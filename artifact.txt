@@ -1,0 +1,1 @@
+File with some default content to be stored as an artifact
